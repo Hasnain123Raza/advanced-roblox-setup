@@ -1,0 +1,31 @@
+name: Bug
+description: Something works wrongly.
+labels: ["bug", "source: dev"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+      description: What you saw, and what should have happened.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How to get there
+      description: Steps, or the place version. Optional.
+  - type: dropdown
+    id: device
+    attributes:
+      label: Device
+      options:
+        - desktop
+        - phone or tablet
+        - gamepad
+        - all
+        - not sure
+  - type: input
+    id: area
+    attributes:
+      label: Area
+      description: Free-form; also add the matching `area:` label.

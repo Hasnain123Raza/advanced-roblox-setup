@@ -1,0 +1,35 @@
+name: Decision
+description: A choice to make later.
+labels: ["decision", "source: dev"]
+body:
+  - type: input
+    id: question
+    attributes:
+      label: Question
+      description: Also the title, as a question.
+    validations:
+      required: true
+  - type: input
+    id: default
+    attributes:
+      label: Default taken
+      description: The choice taken until the developer decides (★).
+    validations:
+      required: true
+  - type: textarea
+    id: options
+    attributes:
+      label: Options
+      description: One alternative per line.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why
+      description: Why the default was taken. Optional.
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: What depends on it. Optional.
