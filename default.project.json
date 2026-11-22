@@ -1,0 +1,168 @@
+{
+	"name": "advanced-roblox-setup",
+	"globIgnorePaths": [
+		"**/package.json",
+		"**/tsconfig.json",
+		"**/__tests__",
+		"**/__tests__/**",
+		"**/jest.config.luau"
+	],
+	"tree": {
+		"$className": "DataModel",
+		"ServerScriptService": {
+			"$className": "ServerScriptService",
+			"TS": {
+				"$path": "out/server"
+			}
+		},
+		"ReplicatedStorage": {
+			"$className": "ReplicatedStorage",
+			"rbxts_include": {
+				"$path": "include",
+				"node_modules": {
+					"$className": "Folder",
+					"@rbxts": {
+						"$path": "node_modules/@rbxts"
+					},
+					"@rbxts-js": {
+						"$className": "Folder",
+						"Boolean": {
+							"$path": "node_modules/@rbxts-js/boolean"
+						},
+						"Collections": {
+							"$path": "node_modules/@rbxts-js/collections"
+						},
+						"Console": {
+							"$path": "node_modules/@rbxts-js/console"
+						},
+						"ES7Types": {
+							"$path": "node_modules/@rbxts-js/es7-types"
+						},
+						"InstanceOf": {
+							"$path": "node_modules/@rbxts-js/instance-of"
+						},
+						"LuauPolyfill": {
+							"$path": "node_modules/@rbxts-js/luau-polyfill"
+						},
+						"Math": {
+							"$path": "node_modules/@rbxts-js/math"
+						},
+						"Number": {
+							"$path": "node_modules/@rbxts-js/number"
+						},
+						"Promise": {
+							"$path": "node_modules/@rbxts-js/roblox-lua-promise"
+						},
+						"React": {
+							"$path": "node_modules/@rbxts-js/react"
+						},
+						"ReactGlobals": {
+							"$path": "node_modules/@rbxts-js/react-globals"
+						},
+						"ReactReconciler": {
+							"$path": "node_modules/@rbxts-js/react-reconciler"
+						},
+						"ReactRoblox": {
+							"$path": "node_modules/@rbxts-js/react-roblox"
+						},
+						"SafeFlags": {
+							"$path": "node_modules/@rbxts-js/safe-flags"
+						},
+						"Scheduler": {
+							"$path": "node_modules/@rbxts-js/scheduler"
+						},
+						"Shared": {
+							"$path": "node_modules/@rbxts-js/shared"
+						},
+						"String": {
+							"$path": "node_modules/@rbxts-js/string"
+						},
+						"Symbol": {
+							"$path": "node_modules/@rbxts-js/symbol-luau"
+						},
+						"Timers": {
+							"$path": "node_modules/@rbxts-js/timers"
+						}
+					}
+				}
+			},
+			"TS": {
+				"$path": "out/shared"
+			},
+			"Models": {
+				"$path": "place/replicated-models"
+			}
+		},
+		"ServerStorage": {
+			"$className": "ServerStorage",
+			"Models": {
+				"$path": "place/server-models"
+			}
+		},
+		"StarterPlayer": {
+			"$className": "StarterPlayer",
+			"$properties": {
+				"CameraMaxZoomDistance": 128,
+				"CharacterBreakJointsOnDeath": false,
+				"CharacterUseJumpPower": false
+			},
+			"StarterPlayerScripts": {
+				"$className": "StarterPlayerScripts",
+				"TS": {
+					"$path": "out/client"
+				}
+			}
+		},
+		"Workspace": {
+			"$path": "place/Workspace.rbxm"
+		},
+		"Lighting": {
+			"$path": "place/Lighting.rbxm"
+		},
+		"Players": {
+			"$className": "Players",
+			"$properties": {
+				"RespawnTime": 3
+			}
+		},
+		"StarterGui": {
+			"$className": "StarterGui",
+			"$properties": {
+				"ScreenOrientation": "Sensor"
+			}
+		},
+		"Teams": {
+			"$className": "Teams"
+		},
+		"ProximityPromptService": {
+			"$className": "ProximityPromptService"
+		},
+		"VoiceChatService": {
+			"$className": "VoiceChatService"
+		},
+		"DataStoreService": {
+			"$className": "DataStoreService"
+		},
+		"Chat": {
+			"$className": "Chat",
+			"$properties": {
+				"BubbleChatEnabled": true
+			}
+		},
+		"TextChatService": {
+			"$path": "place/TextChatService.rbxm"
+		},
+		"HttpService": {
+			"$className": "HttpService",
+			"$properties": {
+				"HttpEnabled": true
+			}
+		},
+		"SoundService": {
+			"$className": "SoundService",
+			"$properties": {
+				"RespectFilteringEnabled": true
+			}
+		}
+	}
+}

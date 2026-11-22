@@ -1,0 +1,25 @@
+{
+	"$schema": "https://unpkg.com/knip@6/schema.json",
+	"entry": [
+		"src/**/*.server.ts",
+		"src/**/*.client.ts",
+		"src/**/jest.config.ts",
+		"src/**/__tests__/**/*.spec.ts",
+		"src/**/*.story.tsx",
+		"tools/**/*.test.ts"
+	],
+	"project": ["src/**/*.{ts,tsx}", "tools/**/*.ts"],
+	"ignoreDependencies": [
+		"@rbxts/types",
+		"@rbxts/compiler-types",
+		"@rbxts/janitor",
+		"@rbxts/observers",
+		"@rbxts/profile-store",
+		"@rbxts/react",
+		"@rbxts/react-roblox",
+		"@rbxts/remo",
+		"@rbxts/t",
+		"@rbxts/ui-labs"
+	],
+	"ignoreBinaries": ["rojo", "lune", "selene", "stylua", "asphalt", "actionlint"]
+}
